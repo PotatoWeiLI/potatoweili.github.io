@@ -69,7 +69,7 @@ let cur=null;function sheet(name,text,url,site){cur={title:name,text,url};$("shn
 $("sha").hidden=!site;$("shm").hidden=!navigator.share;$("shw").href="https://wa.me/?text="+encodeURIComponent(text+" "+url);$("sht").href="https://t.me/share/url?url="+encodeURIComponent(url)+"&text="+encodeURIComponent(text);dlg.showModal()}
 async function copy(u){try{await navigator.clipboard.writeText(u);return true}catch(_){const i=$("shu");i.focus();i.select();try{return document.execCommand("copy")}catch(_){return false}}}
 document.addEventListener("click",ev=>{const b=ev.target.closest(".sh");if(!b)return;
-const site=b.dataset.site,url=site?location.origin+location.pathname:new URL(b.dataset.f,location.href).href,name=site?"Potato Wei Li":b.dataset.n,
+const site=b.dataset.site,url=site?location.origin+location.pathname+"?s=2":new URL(b.dataset.f,location.href).href,name=site?"Potato Wei Li":b.dataset.n,
 text=site?"Potato Wei Li: free Dungeon Rampage mods and the Toto Checker app":name+(b.dataset.app?", an Android app from Potato Wei Li":", a Dungeon Rampage mod from Potato Wei Li");
 if(site)sheet(name,text,url,1);else if(navigator.share){navigator.share({title:name,text,url}).catch(err=>{if(!err||err.name!=="AbortError")sheet(name,text,url)})}else sheet(name,text,url)});
 $("shc").addEventListener("click",async()=>{$("shc").textContent=await copy($("shu").value)?"Link copied":"Hold the link above to copy it"});
