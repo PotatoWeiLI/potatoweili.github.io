@@ -1,0 +1,30 @@
+/* Everything on the site. To post something new, add a block here and put its file in the files folder. */
+const MODS = [
+  { id: "charge-mod", name: "Charge Mod", version: "0.1.3", date: "21 Dec 2026", file: "files/charge_mod-0.1.3.zip", size: "8 KB", art: "sword", isNew: true,
+    runs: "PC and Mac",
+    what: "Tap, spam or hold J, K or L and that weapon only does its charged attack, never a regular one.",
+    points: ["At most one charged attack about every 0.65 seconds", "A slider to go slower, and a switch for each key", "Swap weapons and the newest key press wins"],
+    note: "Passed simulated fights. Not yet played in a real dungeon. If you use another charge mod, turn off the same keys there first." },
+  { id: "friend-buffs", name: "Friend Buffs", version: "0.2.11", date: "21 Dec 2026", file: "files/friend_buffs-0.2.11.zip", size: "8 KB", art: "pot", isNew: true,
+    runs: "PC and Mac",
+    what: "Buffs your friends the moment their hero joins the floor, so you don't have to remember.",
+    points: ["Battle Chef uses every Buff Cooking Pot he has equipped", "Sorcerer and Ranger use the Speed Scroll", "Optional: buff strangers too"],
+    note: "The faster cooking in this version hasn't been played in a real dungeon yet." },
+  { id: "attack-rate", name: "Attack Rate", version: "0.5.1", date: "8 Dec 2026", file: "files/attack_rate-0.5.1.zip", size: "27 KB", art: "dial",
+    runs: "PC and Mac",
+    what: "A small box that shows how fast you're attacking and where your attacks reach.",
+    points: ["Attacks per second for each weapon", "Draws bomb and blast areas: yours green, enemies' red", "Only shows information, changes nothing in the game"],
+    note: "" },
+  { id: "item-box-marker", name: "Item Box Marker", version: "0.2.2", date: "6 Dec 2026", file: "files/item_box_marker-0.2.2.zip", size: "4 KB", art: "box",
+    runs: "PC and Mac",
+    what: "Arrows at the edge of the screen point to item boxes lying on the floor, so you don't walk past one.",
+    points: ["Gold arrows for Royal Item Boxes, white for Item Boxes", "The arrow slides onto the box when it comes into view", "Only shows arrows, changes nothing in the game"],
+    note: "" },
+];
+const APPS = [
+  { id: "toto-checker", name: "Toto Checker", version: "2.0", date: "21 Dec 2026", file: "files/TotoChecker.apk", size: "45 MB", shot: "img/toto.jpg",
+    runs: "Android 7 or newer",
+    what: "Hold your phone over a Singapore lottery slip and it tells you, out loud, if you won. Made for parents and grandparents.",
+    points: ["TOTO, TOTO Match, 4D and Singapore Sweep", "Speaks English or Mandarin, in large print", "Looks up the official result for the date on the slip", "Reads many crumpled slips, and says so when it isn't sure", "Slip pictures stay on the phone"],
+    note: "Version 2.0 hasn't been tried on a real phone yet. Keep every slip until it's been checked at a Singapore Pools outlet. Not made by or connected to Singapore Pools." },
+];
