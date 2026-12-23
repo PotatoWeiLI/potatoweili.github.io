@@ -27,7 +27,7 @@ const APPS = [
     what: "Opens Grab and says which shop, floor and unit to go to, in Mandarin or English.",
     points: [],
     note: "Map data © OpenStreetMap contributors, under the Open Database License. Hawker centre data from data.gov.sg, under the Singapore Open Data Licence 1.0. Not made by or connected to Grab." },
-  { id: "rain-warning", name: "Rain Warning", version: "1.0", date: "24 Dec 2026", file: "files/rain-warning-1.0.zip", size: "37 KB", shot: "img/rain.jpg", alt: "The rain warning in Mandarin, a yellow line under the floor card", cap: "Made-up order",
+  { id: "rain-warning", name: "Rain Warning", version: "1.0", date: "24 Dec 2026", file: "files/rain-warning-1.0.zip", size: "37 KB", shot: "img/rain-warning.jpg", alt: "The rain warning in Mandarin, a yellow line under the floor card", cap: "Made-up order",
     runs: "Rider Helper 2.2.1",
     what: "A mod for Rider Helper: says once, in Mandarin or English, when heavy rain may be coming.",
     points: [],
