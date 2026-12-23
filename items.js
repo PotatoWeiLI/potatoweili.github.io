@@ -22,6 +22,11 @@ const MODS = [
     note: "" },
 ];
 const APPS = [
+  { id: "rider-helper", name: "Rider Helper", version: "2.1", date: "23 Dec 2026", file: "files/RiderHelper-2.1.apk", size: "0.8 MB", shot: "img/rider.jpg", alt: "Rider Helper's first page: Open Grab, today's orders, and the two mods", cap: "Made-up numbers",
+    runs: "Android",
+    what: "Opens Grab and says which shop, floor and unit to go to, in Mandarin or English.",
+    points: [],
+    note: "Map data © OpenStreetMap contributors, under the Open Database License. Hawker centre data from data.gov.sg, under the Singapore Open Data Licence 1.0. Not made by or connected to Grab." },
   { id: "toto-checker", name: "Toto Checker", version: "2.0", date: "21 Dec 2026", file: "files/TotoChecker.apk", size: "45 MB", shot: "img/toto.jpg",
     runs: "Android 7 or newer",
     what: "Hold your phone over a Singapore lottery slip and it tells you, out loud, if you won. Made for parents and grandparents.",
