@@ -22,7 +22,7 @@ const MODS = [
     note: "" },
 ];
 const APPS = [
-  { id: "rider-helper", name: "Rider Helper", version: "2.1", date: "23 Dec 2026", file: "files/RiderHelper-2.1.apk", size: "0.8 MB", shot: "img/rider.jpg", alt: "Rider Helper's first page: Open Grab, today's orders, and the two mods", cap: "Made-up numbers",
+  { id: "rider-helper", name: "Rider Helper", version: "2.2", date: "23 Dec 2026", file: "files/RiderHelper-2.2.apk", size: "0.8 MB", shot: "img/rider.jpg", alt: "Rider Helper's first page: Open Grab, today's orders, and the two mods", cap: "Made-up numbers",
     runs: "Android",
     what: "Opens Grab and says which shop, floor and unit to go to, in Mandarin or English.",
     points: [],
