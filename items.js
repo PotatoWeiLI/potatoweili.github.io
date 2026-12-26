@@ -22,11 +22,16 @@ const MODS = [
     note: "" },
 ];
 const APPS = [
-  { id: "rider-helper", name: "Rider Helper", version: "2.3", date: "24 Dec 2026", file: "files/RiderHelper-2.3.apk", size: "10 MB", shot: "img/rider.jpg", alt: "Rider Helper's first page: Open Grab, today's orders, and the two mods", cap: "Made-up numbers",
+  { id: "rider-helper", name: "Rider Helper", version: "2.3.1", date: "27 Dec 2026", file: "files/RiderHelper-2.3.1.apk", size: "10 MB", shot: "img/rider.jpg", alt: "Rider Helper's first page: Open Grab, today's orders, and the two mods", cap: "Made-up numbers",
     runs: "Android",
     what: "Opens Grab and says which shop, floor and unit to go to, in Mandarin or English.",
     points: [],
     note: "Map data © OpenStreetMap contributors, under the Open Database License. Hawker centre data from data.gov.sg, under the Singapore Open Data Licence 1.0. Not made by or connected to Grab." },
+  { id: "chat-helper", name: "Chat Helper", version: "1.0", date: "27 Dec 2026", file: "files/chat-helper-1.0.zip", size: "46 KB", shot: "img/chat-helper.jpg", alt: "A customer's message in Mandarin, and the rider's spoken answer ready to send", cap: "Made-up chat",
+    runs: "Rider Helper 2.3.1 with its AI",
+    what: "A mod for Rider Helper: tells customers' messages in Mandarin; answer by speaking Mandarin, and it writes the English.",
+    points: [],
+    note: "Translated by the AI on the phone, which can be wrong. Not made by or connected to Grab." },
   { id: "rain-warning", name: "Rain Warning", version: "1.0", date: "24 Dec 2026", file: "files/rain-warning-1.0.zip", size: "37 KB", shot: "img/rain-warning.jpg", alt: "The rain warning in Mandarin, a yellow line under the floor card", cap: "Made-up order",
     runs: "Rider Helper 2.2.1 or newer",
     what: "A mod for Rider Helper: says once, in Mandarin or English, when heavy rain may be coming.",
